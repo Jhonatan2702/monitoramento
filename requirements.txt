@@ -1,3 +1,5 @@
+flask
+requests
 fastapi
-python-telegram-bot
 uvicorn
+python-telegram-bot
