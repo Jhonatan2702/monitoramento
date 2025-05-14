@@ -1,1 +1,2 @@
-# monitoramento
+# Monitoramento
+pip install -r requirements.txt
